@@ -1,0 +1,25 @@
+# Public example config. Do not place API keys in this file.
+# Copy to configs/models.yaml and set enabled=true for the models you will run.
+models:
+  - run_name: openai_gpt54mini
+    provider: openai
+    model: gpt-5.4-mini
+    enabled: false
+    api_key_env: OPENAI_API_KEY
+    temperature: 0.2
+    top_p: 0.95
+    max_output_tokens: 2048
+
+  - run_name: anthropic_sonnet5
+    provider: anthropic
+    model: claude-sonnet-5
+    enabled: false
+    api_key_env: ANTHROPIC_API_KEY
+    max_output_tokens: 2048
+
+  - run_name: anthropic_haiku45
+    provider: anthropic
+    model: claude-haiku-4-5-20251001
+    enabled: false
+    api_key_env: ANTHROPIC_API_KEY
+    max_output_tokens: 2048

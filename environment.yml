@@ -1,0 +1,15 @@
+name: syntax-grounded-prompting
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pandas
+  - scipy
+  - pyyaml
+  - matplotlib
+  - pip:
+      - openai>=1.60.0
+      - anthropic>=0.39.0
+      - python-dotenv>=1.0.1
+      - tenacity>=8.2.0

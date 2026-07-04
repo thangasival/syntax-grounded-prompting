@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Syntax-Grounded Prompting for Reliable LLM Code Generation"
+message: "If you use this code or results, please cite the accompanying manuscript and repository archive."
+type: software
+authors:
+  - family-names: "[AUTHOR FAMILY NAME]"
+    given-names: "[AUTHOR GIVEN NAME]"
+repository-code: "https://github.com/[USERNAME]/syntax-grounded-prompting"
+abstract: "Experimental pipeline for evaluating syntax-grounded prompting, first-pass generation, and one-repair workflows across Python and SQL symbolic-generation tasks."
+keywords:
+  - large-language-models
+  - code-generation
+  - program-repair
+  - prompting
+  - abstract-syntax-tree
+  - text-to-sql
+license: MIT
+version: 0.1.0
+date-released: "2026-07-04"

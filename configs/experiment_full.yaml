@@ -1,0 +1,27 @@
+project_title: "Syntax-Grounded Prompting for Reliable LLM Code Generation"
+method_short_name: "SGP"
+primary_metric: "Pass@1"
+timeout_seconds: 5
+python_tasks: data/tasks/python_full_humaneval_mbpp.jsonl
+sql_tasks: data/tasks/sql_full_120.jsonl
+python_first_pass_strategies:
+  - vanilla
+  - structured_cot
+  - self_planning
+  - sgp
+  - sgp_observable
+sql_first_pass_strategies:
+  - sql_vanilla
+  - sql_structured_cot
+  - sql_sgp
+  - sql_sgp_observable
+python_repair_strategies:
+  - vanilla_repair
+  - structured_cot_repair
+  - sgp_repair
+  - sgp_observable_repair
+sql_repair_strategies:
+  - sql_vanilla_repair
+  - sql_structured_cot_repair
+  - sql_sgp_repair
+  - sql_sgp_observable_repair
