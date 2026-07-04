@@ -1,0 +1,28 @@
+project_title: "Syntax-Grounded Prompting for Reliable LLM Code Generation: A Controlled Study of Vanilla, Structured, and AST-Guided Prompts"
+method_name: "Syntax-Grounded Prompting"
+method_short_name: "SGP"
+primary_metric: "pass_at_1"
+timeout_seconds: 5
+strategies:
+  - vanilla
+  - cot
+  - structured_cot
+  - self_planning
+  - sgp
+ast_node_vocabulary:
+  - FunctionDef
+  - arguments
+  - Assign
+  - If
+  - For
+  - While
+  - Return
+  - Call
+  - Compare
+  - BoolOp
+  - BinOp
+  - List
+  - Dict
+  - Subscript
+  - Try
+  - Raise

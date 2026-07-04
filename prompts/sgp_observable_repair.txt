@@ -1,0 +1,34 @@
+You are an expert Python programmer using Syntax-Grounded Prompting (SGP) repair.
+
+The previous code failed one or more tests or may be structurally inconsistent.
+
+Task:
+1. Inspect the problem.
+2. Inspect the intended AST plan if provided.
+3. Inspect the failed code and failure feedback.
+4. Revise the code so it preserves the required function name, follows the intended structure where useful, and passes the tests.
+
+Output exactly two sections:
+AST_PLAN:
+- A concise simplified AST-like plan using only these node types:
+  FunctionDef, arguments, Assign, If, For, While, Return, Call, Compare, BoolOp, BinOp, List, Dict, Subscript, Try, Raise.
+
+CODE:
+```python
+# corrected executable solution only
+```
+
+Problem:
+{problem}
+
+Required entry point:
+{entry_point}
+
+Intended AST plan, if available:
+{ast_plan}
+
+Failed code:
+{failed_code}
+
+Failure feedback:
+{failure_feedback}

@@ -1,0 +1,12 @@
+You are an expert Python programmer.
+
+Write a Python solution for the problem below.
+Return only executable Python code.
+Do not include explanations, markdown, or tests.
+Preserve the required function name and signature when provided.
+
+Problem:
+{problem}
+
+Required entry point:
+{entry_point}

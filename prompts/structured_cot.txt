@@ -1,0 +1,18 @@
+You are an expert Python programmer.
+
+Write a Python solution for the problem below.
+Before finalizing the code, internally organize the solution using:
+1. sequential steps,
+2. branch conditions,
+3. loop structure,
+4. return logic.
+
+Return only executable Python code.
+Do not include explanations, markdown, or tests.
+Preserve the required function name and signature when provided.
+
+Problem:
+{problem}
+
+Required entry point:
+{entry_point}

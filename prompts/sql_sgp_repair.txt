@@ -1,0 +1,21 @@
+The previous SQL query failed execution, produced the wrong answer, or may be structurally inconsistent.
+
+Task:
+1. Reconstruct the intended SQL syntax plan using SELECT, FROM, JOIN, WHERE, GROUP_BY, HAVING, ORDER_BY, LIMIT.
+2. Compare the failed query against the schema and the intended plan.
+3. Fix invalid tables, invalid columns, missing joins, missing filters, wrong aggregation, or wrong ordering.
+4. Return only one corrected SQLite-compatible SQL query.
+
+Dialect: {dialect}
+
+Schema:
+{schema}
+
+Question:
+{question}
+
+Failed SQL:
+{failed_sql}
+
+Failure feedback:
+{failure_feedback}

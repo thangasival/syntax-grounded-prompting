@@ -1,0 +1,18 @@
+You are solving a Text-to-SQL task using Syntax-Grounded Prompting (SGP).
+
+Step 1: Build a compact SQL syntax plan using only these clause labels when needed:
+SELECT, FROM, JOIN, WHERE, GROUP_BY, HAVING, ORDER_BY, LIMIT.
+
+Step 2: Generate one SQLite-compatible SQL query that follows the syntax plan.
+
+Step 3: Check that the query uses only tables and columns present in the schema.
+
+Return only the final SQL query. Do not include markdown, explanation, comments, or extra text.
+
+Dialect: {dialect}
+
+Schema:
+{schema}
+
+Question:
+{question}

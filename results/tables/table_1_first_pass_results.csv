@@ -1,0 +1,10 @@
+Track,Prompt strategy,N,Pass@1,Parse success,Timeout,Avg. tokens,Structural conformance
+python,self_planning,1773,65.5%,99.9%,5.1%,350.0,—
+python,sgp,1773,66.3%,100.0%,0.2%,443.3,—
+python,sgp_observable,1773,66.4%,99.9%,0.1%,503.6,0.950
+python,structured_cot,1773,66.5%,99.9%,4.2%,386.1,—
+python,vanilla,1773,65.4%,99.9%,8.0%,334.6,—
+sql,sql_sgp,360,69.2%,99.7%,0.0%,333.1,—
+sql,sql_sgp_observable,360,68.9%,100.0%,0.0%,365.6,0.990
+sql,sql_structured_cot,360,54.7%,92.2%,0.0%,339.4,—
+sql,sql_vanilla,360,63.9%,100.0%,0.0%,245.6,—

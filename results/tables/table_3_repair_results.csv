@@ -1,0 +1,9 @@
+Track,Repair strategy,N,Repair success,Parse success,Timeout,Avg. tokens,Structural conformance
+python,sgp_observable_repair,596,52.7%,98.0%,0.7%,1113.3,0.972
+python,sgp_repair,597,55.3%,98.0%,0.3%,682.5,—
+python,structured_cot_repair,594,52.5%,98.0%,11.1%,802.5,—
+python,vanilla_repair,613,48.6%,98.2%,16.5%,716.2,—
+sql,sql_sgp_observable_repair,112,20.5%,100.0%,0.0%,726.5,1.000
+sql,sql_sgp_repair,111,13.5%,100.0%,0.0%,581.1,—
+sql,sql_structured_cot_repair,163,24.5%,93.3%,0.0%,490.1,—
+sql,sql_vanilla_repair,130,10.8%,100.0%,0.0%,385.2,—

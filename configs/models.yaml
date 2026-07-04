@@ -1,0 +1,36 @@
+# Freeze exact model IDs here before running a publishable experiment.
+# Keep enabled=false for models you do not want to run.
+models:
+  - run_name: openai_gpt54mini
+    provider: openai
+    model: gpt-5.4-mini
+    enabled: true
+    api_key_env: OPENAI_API_KEY
+    temperature: 0.2
+    top_p: 0.95
+    max_output_tokens: 2048
+
+  - run_name: openai_gpt55
+    provider: openai
+    model: gpt-5.5
+    enabled: false
+    api_key_env: OPENAI_API_KEY
+    temperature: 0.2
+    top_p: 0.95
+    max_output_tokens: 2048
+
+  - run_name: anthropic_sonnet5
+    provider: anthropic
+    model: claude-sonnet-5
+    enabled: true
+    api_key_env: ANTHROPIC_API_KEY
+    # Sonnet 5 rejects any non-default temperature/top_p/top_k outright; omit both.
+    max_output_tokens: 2048
+
+  - run_name: anthropic_haiku45
+    provider: anthropic
+    model: claude-haiku-4-5-20251001
+    enabled: true
+    api_key_env: ANTHROPIC_API_KEY
+    # This deployed snapshot rejects temperature/top_p outright, same as Sonnet 5; omit both.
+    max_output_tokens: 2048

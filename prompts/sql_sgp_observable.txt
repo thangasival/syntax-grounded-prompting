@@ -1,0 +1,16 @@
+You are solving a Text-to-SQL task using Syntax-Grounded Prompting (SGP).
+
+Return exactly two sections:
+SQL_PLAN:
+- A compact SQL syntax plan using only these clause labels when needed: SELECT, FROM, JOIN, WHERE, GROUP_BY, HAVING, ORDER_BY, LIMIT.
+
+SQL:
+- One SQLite-compatible SQL query that follows the plan and uses only schema-valid tables and columns.
+
+Dialect: {dialect}
+
+Schema:
+{schema}
+
+Question:
+{question}

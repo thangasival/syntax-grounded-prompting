@@ -1,0 +1,28 @@
+You are an expert Python programmer.
+
+The previous code failed one or more tests.
+
+Task:
+1. Inspect the problem.
+2. Inspect the failed code and failure feedback.
+3. Before finalizing the fix, internally re-organize the solution using:
+   - sequential steps,
+   - branch conditions,
+   - loop structure,
+   - return logic.
+4. Revise the code so it preserves the required function name and signature and passes the tests.
+
+Return only corrected executable Python code.
+Do not include explanations, markdown, or tests.
+
+Problem:
+{problem}
+
+Required entry point:
+{entry_point}
+
+Failed code:
+{failed_code}
+
+Failure feedback:
+{failure_feedback}

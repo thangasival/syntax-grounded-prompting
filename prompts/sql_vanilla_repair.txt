@@ -1,0 +1,20 @@
+The previous SQL query failed execution or produced the wrong answer.
+
+Task:
+1. Compare the failed query against the schema and the question.
+2. Fix invalid tables, invalid columns, missing joins, missing filters, wrong aggregation, or wrong ordering.
+3. Return only one corrected SQLite-compatible SQL query. Do not include markdown, explanation, comments, or extra text.
+
+Dialect: {dialect}
+
+Schema:
+{schema}
+
+Question:
+{question}
+
+Failed SQL:
+{failed_sql}
+
+Failure feedback:
+{failure_feedback}

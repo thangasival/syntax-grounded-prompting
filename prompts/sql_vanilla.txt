@@ -1,0 +1,12 @@
+You are solving a Text-to-SQL task.
+
+Write one SQLite-compatible SQL query that answers the question using only the provided schema.
+Return only the final SQL query. Do not include markdown, explanation, comments, or extra text.
+
+Dialect: {dialect}
+
+Schema:
+{schema}
+
+Question:
+{question}

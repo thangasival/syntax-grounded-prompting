@@ -1,0 +1,30 @@
+The previous SQL query failed execution, produced the wrong answer, or may be structurally inconsistent.
+
+Task:
+1. Inspect the intended SQL syntax plan if provided.
+2. Compare the failed query against the schema and the intended plan.
+3. Fix invalid tables, invalid columns, missing joins, missing filters, wrong aggregation, or wrong ordering.
+
+Return exactly two sections:
+SQL_PLAN:
+- A compact SQL syntax plan using only these clause labels when needed: SELECT, FROM, JOIN, WHERE, GROUP_BY, HAVING, ORDER_BY, LIMIT.
+
+SQL:
+- One corrected SQLite-compatible SQL query that follows the plan and uses only schema-valid tables and columns.
+
+Dialect: {dialect}
+
+Schema:
+{schema}
+
+Question:
+{question}
+
+Intended SQL plan, if available:
+{sql_plan}
+
+Failed SQL:
+{failed_sql}
+
+Failure feedback:
+{failure_feedback}

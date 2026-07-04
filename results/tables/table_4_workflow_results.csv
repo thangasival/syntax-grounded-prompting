@@ -1,0 +1,9 @@
+Track,Workflow strategy,N,First-pass,Failed rows repaired,Conditional repair,One-repair workflow,First-pass tokens,Expected workflow tokens,Workflow success / 1k tokens
+python,sgp,1773,66.3%,597,55.3%,84.9%,443.3,668.9,1.270
+python,sgp_observable,1773,66.4%,596,52.7%,84.1%,503.6,870.9,0.966
+python,structured_cot,1773,66.5%,594,52.5%,84.1%,386.1,651.3,1.291
+python,vanilla,1773,65.4%,613,48.6%,82.2%,334.6,578.6,1.421
+sql,sql_sgp,360,69.2%,111,13.5%,73.3%,333.1,512.3,1.432
+sql,sql_sgp_observable,360,68.9%,112,20.5%,75.3%,365.6,591.6,1.272
+sql,sql_structured_cot,360,54.7%,163,24.5%,65.8%,339.4,561.3,1.173
+sql,sql_vanilla,360,63.9%,130,10.8%,67.8%,245.6,384.7,1.762

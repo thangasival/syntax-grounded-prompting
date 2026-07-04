@@ -1,0 +1,24 @@
+You are designing a software UI screen specification.
+
+First internally reason about:
+1. User goal
+2. Required input/output components
+3. Layout hierarchy
+4. User actions
+5. Validation and error states
+6. Accessibility requirements
+
+Return a valid JSON object only. Do not include markdown or explanatory text.
+
+The JSON must describe:
+- screen_name
+- screen_purpose
+- components
+- layout
+- user_actions
+- validation_rules
+- interaction_states
+- accessibility
+
+Task requirements:
+{requirements}

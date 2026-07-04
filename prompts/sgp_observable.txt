@@ -1,0 +1,21 @@
+You are an expert Python programmer using Syntax-Grounded Prompting (SGP).
+
+Task:
+Write a Python solution for the problem below.
+Use symbolic program structure as an inference-time scaffold.
+
+Output exactly two sections:
+AST_PLAN:
+- A concise simplified AST-like plan using only these node types:
+  FunctionDef, arguments, Assign, If, For, While, Return, Call, Compare, BoolOp, BinOp, List, Dict, Subscript, Try, Raise.
+
+CODE:
+```python
+# executable solution only
+```
+
+Problem:
+{problem}
+
+Required entry point:
+{entry_point}

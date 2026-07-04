@@ -1,0 +1,8 @@
+Comparison,n_pairs,A rate,B rate,Delta,a_wins,b_wins,p
+sgp_observable vs vanilla,1773,84.1%,82.2%,1.9 pp,122,89,0.02736
+sgp vs vanilla,1773,84.9%,82.2%,2.7 pp,114,66,0.0004284
+structured_cot vs vanilla,1773,84.1%,82.2%,1.9 pp,103,70,0.01474
+sgp vs structured_cot,1773,84.9%,84.1%,0.8 pp,75,60,0.2281
+sql_sgp_observable vs sql_vanilla,360,75.3%,67.8%,7.5 pp,43,16,0.0005844
+sql_sgp vs sql_vanilla,360,73.3%,67.8%,5.6 pp,33,13,0.004534
+sql_sgp_observable vs sql_structured_cot,360,75.3%,65.8%,9.4 pp,43,9,2.038e-06

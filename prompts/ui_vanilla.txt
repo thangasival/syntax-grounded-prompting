@@ -1,0 +1,16 @@
+You are designing a software UI screen specification.
+
+Return a valid JSON object only. Do not include markdown.
+
+The JSON must describe:
+- screen_name
+- screen_purpose
+- components
+- layout
+- user_actions
+- validation_rules
+- interaction_states
+- accessibility
+
+Task requirements:
+{requirements}

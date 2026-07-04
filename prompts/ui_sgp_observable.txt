@@ -1,0 +1,21 @@
+You are designing a software UI screen specification using Screen-Grounded Prompting.
+
+Return exactly two sections:
+
+SCREEN_TREE:
+A concise tree using only these node types:
+Screen, Header, Section, Form, Field, Button, Table, Card, List, Navigation, Modal, Alert, State, Validation, Accessibility.
+
+UI_SPEC:
+A valid JSON object with these fields:
+- screen_name
+- screen_purpose
+- components
+- layout
+- user_actions
+- validation_rules
+- interaction_states
+- accessibility
+
+Task requirements:
+{requirements}
